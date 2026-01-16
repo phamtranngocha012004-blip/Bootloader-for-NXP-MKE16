@@ -1,0 +1,2 @@
+../source/app/src/boot_loader.c:48:6:jump_Application	16	static
+../source/app/src/boot_loader.c:62:5:main	80	static

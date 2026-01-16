@@ -1,0 +1,5 @@
+../source/hal/src/queue.c:26:6:get_Frame	16	static
+../source/hal/src/queue.c:47:10:get_current	16	static
+../source/hal/src/queue.c:71:7:get_Address_Data	32	static
+../source/hal/src/queue.c:86:6:convert_Char_to_HEX	24	static
+../source/hal/src/queue.c:100:6:init_queue	16	static

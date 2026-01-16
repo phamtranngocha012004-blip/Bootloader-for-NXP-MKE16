@@ -1,0 +1,6 @@
+../source/hal/src/srec.c:26:5:convert_Hex_to_Dec	24	static
+../source/hal/src/srec.c:49:20:check_Start	24	static
+../source/hal/src/srec.c:67:18:check_Hex	24	static
+../source/hal/src/srec.c:89:24:check_Bytecount	32	static
+../source/hal/src/srec.c:118:23:check_Checksum	32	static
+../source/hal/src/srec.c:156:20:check_frame	32	static

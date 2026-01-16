@@ -1,0 +1,5 @@
+../source/driver/src/flash.c:20:10:Read_FlashAddress	16	static
+../source/driver/src/flash.c:26:9:Program_LongWord_8B	16	static
+../source/driver/src/flash.c:59:9:Program_LongWord	16	static
+../source/driver/src/flash.c:92:10:Erase_Sector	16	static
+../source/driver/src/flash.c:119:10:Erase_Multi_Sector	32	static

@@ -1,0 +1,4 @@
+../source/app/src/app.c:19:6:init_Led	8	static
+../source/app/src/app.c:35:6:init_Button	8	static
+../source/app/src/app.c:45:6:turn_Green_Led	8	static
+../source/app/src/app.c:51:6:turn_Red_Led	8	static

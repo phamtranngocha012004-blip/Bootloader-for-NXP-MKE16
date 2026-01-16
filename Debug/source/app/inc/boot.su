@@ -1,0 +1,8 @@
+../source/app/inc/boot.c:28:6:get_Frame	32	static
+../source/app/inc/boot.c:50:7:get_current	16	static
+../source/app/inc/boot.c:71:6:send_character	16	static
+../source/app/inc/boot.c:78:6:send_data	24	static
+../source/app/inc/boot.c:87:6:LPUART0_IRQHandler	8	static
+../source/app/inc/boot.c:96:6:display_Frame	40	static
+../source/app/inc/boot.c:119:6:convert_Char_to_HEX	24	static
+../source/app/inc/boot.c:136:5:main	64	static
